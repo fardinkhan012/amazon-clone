@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+.nav{
+    z-index: 1000;
+    top: 0px;
+    position: sticky;
+    height: 50px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    height: 50px;
+    width: 140px;
+   
+
+    margin-left: 30px;
+    border-radius: 1px solid white;
+    
+    background-image: url(amazon_logo.png);
+    background-size: cover;
+    padding-bottom: 19px;
+}
+.nav a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+
+}
+#search{
+    margin-left: 30px;
+    height: 26px;
+    width: 250px;
+    border-radius: 10px;
+    text-align: center;
+
+}
+.spart{
+    margin-left:15%;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    padding-right: 29px;
+}
+.spart button{
+    margin-left: 50px;
+    background-color: blue;
+    color: white;
+    border: none;
+    width: 65px;
+    border-radius: 3px;
+    height: 30px;
+    font-size: 20px;
+    
+}
+.hero{
+    height:550px;
+    width: 100%;
+    
+   
+    background-image: url(https://techcrunch.com/wp-content/uploads/2020/11/GettyImages-1211125072.jpg?w=1024);
+    background-size: cover;
+    background-position: center;
+    
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+   
+    
+}
+.heronotice{
+    
+ 
+    margin-bottom: 15px;
+    height:25px;
+    width: 80%;
+    border: 1px solid white;
+    align-items: center;
+    display: flex;
+    border-radius: 10px;
+    justify-content: center;
+    background-color: white;
+    color: black;
+    font-size: 15px;
+    
+   
+   
+   
+
+}
+
+.main{
+    width: 100%;
+    
+background-color: #e2e7e6;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.box{
+    margin-top: 20px;
+    margin-left: px;
+    height: 350px;
+    width: 21%;
+    gap: 20px;
+    transition: all 0.2s ease-in 0s;
+      border-radius: 10px;
+   
+   
+}
+.box:hover{
+  transform: scale(1.05);
+  z-index: 900;
+  
+}
+#box1{
+    background-image:url(750x390_fireTV_v4.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#box2{
+    background-image:url(pexels-photo-3766111.webp);
+    background-size: cover;
+    background-position: center;
+}
+#box3{
+    background-image:url(best-rated-amazon-basics-products.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+#box4{
+    background-image:url(shutterstock_2050982990-750x406.webp);
+    background-size: cover;
+    background-position: center;
+}
+#box5{
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYrUEkOwO-w5QQxDEGxmdLIzfEkkFFaEhHVQ&s);
+    background-size: cover;
+    background-position: center;
+}
+#box6{
+    background-image:url(https://images.meesho.com/images/products/443983881/rm5wp_512.webp?width=512);
+    background-size: cover;
+    background-position: center;
+}
+#box7{
+    background-image:url(https://m.media-amazon.com/images/I/91it63vJlGL._AC_UY1100_.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#box8{
+    background-image:url(Amazon-Product-Photography.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#backnotice{
+    margin-top: 42px;
+height: 40px;
+width: 100%;
+background-color: rgb(4, 20, 37);
+color: white;
+text-align: center;
+display: flex;
+justify-content: center;
+
+}
+#backnotice a{
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    margin: auto 0;
+}
+#nextpage{
+    border-top: 1px solid white;
+height: 40px;
+width: 100%;
+background-color: rgb(4, 20, 37);
+color: white;
+text-align: center;
+display: flex;
+justify-content: center;
+
+}
+#nextpage a{
+    font-size: 15px;
+    margin: auto 0;
+    text-decoration: none;
+    text-align: center;
+    color: rgb(88, 83, 83) ;
+}
+.footer{
+    padding-top: 50px;
+    padding-bottom: 30px;
+    
+    width: 100%;
+    background-color:rgb(2, 11, 20);
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+   
+}
+
+.footer-box{
+        display: flex;
+    flex-direction: column;
+     text-decoration: none;
+     color: white;
+}
+#one a{
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+}
+#two a{
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+}
+#three a{
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+}
+#four a{
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+}
